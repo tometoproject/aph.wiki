@@ -1,0 +1,1 @@
+- register now takes `plain_password` instead of `password`
