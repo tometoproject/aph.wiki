@@ -1,1 +1,2 @@
 - register now takes `plain_password` instead of `password`
+- register takes all info inside a `user` object as opposed to top-level keys
