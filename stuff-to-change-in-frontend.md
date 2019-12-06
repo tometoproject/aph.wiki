@@ -1,2 +1,4 @@
-- register now takes `plain_password` instead of `password`
 - register takes all info inside a `user` object as opposed to top-level keys
+- successful requests return a `data` object with the result info in it
+- validation-based errors return in `errors.[validation field]`
+- straight-up 404, 400, 401 or 500 errors return as a `message` string
